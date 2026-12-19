@@ -1,0 +1,9 @@
+.env
+token.json
+state.json
+sim.json
+sold.flag
+*.log
+data/
+venv/
+__pycache__/
